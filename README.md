@@ -180,7 +180,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiChaelinzo&layout=compact&langs_count=20&theme=dracula&title_color=ff073a&text_color=ff073a&bg_color=000000&hide_border=true" alt="Top Languages"/>
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MiChaelinzo&theme=radical"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MiChaelinzo&theme=dark"/>
 </p>
 </details>
 <div align="right">Made 🦾 by <a href="https://github.com/MiChaelinzo">@MiChaelinzo</a>.</div>
