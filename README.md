@@ -87,7 +87,7 @@
 ## 🏆 A W A R D S
 
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Michaelinzo&theme=dracula" alt="trophy" />
+  <img src="https://trophy.ryglcloud.net/?username=Michaelinzo&theme=radical" alt="trophy" />
 </p>
 
 ---
