@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff073a&color_dots=%231a0005,%238b0018,%23c4002e,%23ff073a,%23ff4d6d
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ff073a&color_dots=%230d0003,%235c0010,%238b0018,%23ff073a,%23ff4d6d
 
       - name: Checkout output branch to preserve existing files
         uses: actions/checkout@v4
