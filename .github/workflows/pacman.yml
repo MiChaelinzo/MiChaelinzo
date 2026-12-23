@@ -23,6 +23,20 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
 
+      - name: Recolour pacman graph dark red neon
+        run: |
+          for f in dist/pacman-contribution-graph*.svg; do
+            [ -f "$f" ] || continue
+            sed -i \
+              -e 's/#ebedf0/#1a0005/gI' -e 's/#161b22/#1a0005/gI' \
+              -e 's/#9be9a8/#8b0018/gI' -e 's/#0e4429/#5c0010/gI' \
+              -e 's/#40c463/#c4002e/gI' -e 's/#006d32/#8b0018/gI' \
+              -e 's/#30a14e/#ff073a/gI' -e 's/#26a641/#ff073a/gI' \
+              -e 's/#216e39/#ff4d6d/gI' -e 's/#39d353/#ff4d6d/gI' \
+              -e 's/#57606a/#8b0018/gI' -e 's/#8b949e/#ff4d6d/gI' \
+              "$f"
+          done
+
       - name: Checkout output branch to preserve existing files
         uses: actions/checkout@v4
         with:
