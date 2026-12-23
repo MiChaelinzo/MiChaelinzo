@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <img alt="Cyberpunk Cityscape GIF" src="https://github.com/MiChaelinzo/MiChaelinzo/blob/master/source.gif" width="100%" style="border-radius:15px;"/>
+  <img alt="Cyberpunk Cityscape GIF" src="https://github.com/MiChaelinzo/MiChaelinzo/blob/master/source.gif" width="100%" style="border-radius:15px;filter:grayscale(1) sepia(1) hue-rotate(-50deg) saturate(4) brightness(0.75) contrast(1.25);"/>
 </div>
 
 ---
