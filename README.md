@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <img alt="Cyberpunk Cityscape GIF" src="https://github.com/MiChaelinzo/MiChaelinzo/blob/master/source.gif" width="100%" style="border-radius:15px;filter:grayscale(1) sepia(1) hue-rotate(-50deg) saturate(4) brightness(0.75) contrast(1.25);"/>
+  <img alt="Cyberpunk Cityscape GIF" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/master/source.gif" width="100%"/>
 </div>
 
 ---
@@ -34,12 +34,12 @@
     <img src="https://img.shields.io/badge/-YouTube-ff073a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
   <a href="https://twitter.com/michaelinzotech" target="_blank">
-    <img src="https://img.shields.io/badge/-X (Twitter)-ff073a?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+    <img src="https://img.shields.io/badge/-X_Twitter-ff073a?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
   <a href="https://www.linkedin.com/in/michaelinzo" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-ff073a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://instagram.com/michaelinzo_tech_cybernetics" target="_blank">
+  <a href="https://instagram.com/michaelinzo_tech_cyborgs" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-ff073a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
@@ -73,8 +73,6 @@
   </div>
 </details>
 
-### ⌚ Daily Streak
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MiChaelinzo&bg_color=000000&color=ff073a&line=8b0018&point=ff073a&area=true&hide_border=true)
 
 ### 🧠 Top Languages
 
@@ -96,16 +94,16 @@
 <p align="center">
     <!-- Languages -->
     <img src="https://img.shields.io/badge/C-1a0005?style=for-the-badge&logo=c&logoColor=ff073a" alt="C"/>
-    <img src="https://img.shields.io/badge/C%23-1a0005?style=for-the-badge&logo=c-sharp&logoColor=ff073a" alt="C#"/>
-    <img src="https://img.shields.io/badge/C++-1a0005?style=for-the-badge&logo=c%2B%2B&logoColor=ff073a" alt="C++"/>
+    <img src="https://img.shields.io/badge/C%23-1a0005?style=for-the-badge&logo=dotnet&logoColor=ff073a" alt="C#"/>
+    <img src="https://img.shields.io/badge/C%2B%2B-1a0005?style=for-the-badge&logo=cplusplus&logoColor=ff073a" alt="C++"/>
     <img src="https://img.shields.io/badge/Python-1a0005?style=for-the-badge&logo=python&logoColor=ff073a" alt="Python"/>
-    <img src="https://img.shields.io/badge/Java-1a0005?style=for-the-badge&logo=java&logoColor=ff073a" alt="Java"/>
+    <img src="https://img.shields.io/badge/Java-1a0005?style=for-the-badge&logo=openjdk&logoColor=ff073a" alt="Java"/>
     <img src="https://img.shields.io/badge/JavaScript-1a0005?style=for-the-badge&logo=javascript&logoColor=ff073a" alt="JavaScript"/>
     <img src="https://img.shields.io/badge/TypeScript-1a0005?style=for-the-badge&logo=typescript&logoColor=ff073a" alt="TypeScript"/>
     <img src="https://img.shields.io/badge/Go-1a0005?style=for-the-badge&logo=go&logoColor=ff073a" alt="Go"/>
     <img src="https://img.shields.io/badge/Rust-1a0005?style=for-the-badge&logo=rust&logoColor=ff073a" alt="Rust"/>
     <img src="https://img.shields.io/badge/HTML5-1a0005?style=for-the-badge&logo=html5&logoColor=ff073a" alt="HTML5"/>
-    <img src="https://img.shields.io/badge/CSS3-1a0005?style=for-the-badge&logo=css3&logoColor=ff073a" alt="CSS3"/>
+    <img src="https://img.shields.io/badge/CSS3-1a0005?style=for-the-badge&logo=css&logoColor=ff073a" alt="CSS3"/>
     <img src="https://img.shields.io/badge/Sass-1a0005?style=for-the-badge&logo=sass&logoColor=ff073a" alt="Sass"/>
     <img src="https://img.shields.io/badge/Tailwind_CSS-1a0005?style=for-the-badge&logo=tailwindcss&logoColor=ff073a" alt="Tailwind CSS"/>
     <img src="https://img.shields.io/badge/React-1a0005?style=for-the-badge&logo=react&logoColor=ff073a" alt="React"/>
@@ -139,20 +137,11 @@
 
 ---
 
-<details open>
-<summary><h3><g-emoji class="g-emoji" alias="chart_with_upwards_trend" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4c8.png">📈</g-emoji> D E T A I L E D _ S T A T S</h3></summary>
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph/?username=MiChaelinzo&bg_color=000000&color=ff073a&line=ff073a&point=ff073a&area=true&hide_border=true&title=Contribution+Graph" alt="Contribution Graph"/>
-  <br>
-<!--  <img src="https://github-readme-stats-sigma-five.vercel.app/api/wakatime?username=MiChaelinzo&bg_color=000000&title_color=ff073a&text_color=ff073a&hide_border=true&layout=compact" alt="WakaTime Stats"/>
-</div>
-</details>
--->
   
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake.svg">
-  <img style="filter:hue-rotate(-115deg) saturate(2.2) brightness(0.9) contrast(1.15);" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake.svg">
 </picture>
 
 <br clear="both">
@@ -160,18 +149,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph.svg">
-  <img style="filter:hue-rotate(-115deg) saturate(2.2) brightness(0.9) contrast(1.15);" alt="pacman contribution graph" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph.svg">
 </picture>
 
-### ⏱️ WakaTime Stats
-
-<p align="center">
-  <a href="https://wakatime.com/@MiChaelinzo">
-    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=MiChaelinzo&layout=compact&hide_border=true&bg_color=000000&title_color=ff073a&text_color=ff073a&icon_color=ff073a" alt="WakaTime Stats"/>
-  </a>
-</p>
-
-> **Note:** WakaTime stats require an active [WakaTime](https://wakatime.com) account with the same username. If stats are not displaying, ensure your WakaTime profile is public and you have coding activity tracked by WakaTime.
 
 <details open>
 <summary><h4>📊 More Statistics</h4></summary>
