@@ -139,17 +139,17 @@
 
   
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake-dark.svg?v=red2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake.svg?v=red2">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/github-contribution-grid-snake.svg?v=red2">
 </picture>
 
 <br clear="both">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph-dark.svg?v=red2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph.svg?v=red2">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MiChaelinzo/MiChaelinzo/output/pacman-contribution-graph.svg?v=red2">
 </picture>
 
 
